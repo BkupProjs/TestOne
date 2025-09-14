@@ -1,0 +1,49 @@
+## Text assets to change per campaign
+
+Provide **5 short headlines (≤30c)**, **5 long headlines (≤90c)**, **5 descriptions (≤90c)** per campaign. Google will mix & match.
+
+### Campaign 1 (Growth: PH, ZA, SG, MY, ID, TH, VN, EG, TR, MX, BR, CO, PE, CL, AR, PL, RO, CZ, HU)
+
+**Angle:** free, fast, simple, “sign on phone,” photo signing.
+
+- Short H:
+    - Free digital signature app
+    - Sign PDF & images fast
+    - Create signature in seconds
+    - Easy e-signature tool
+    - Document signer for mobile
+- Long H:
+    - Create your digital signature and sign PDFs or photos in seconds.
+    - Sign forms and documents on your phone—no printer or scanner needed.
+    - Add your e-signature to PDFs and images quickly and securely.
+    - Make a signature once, reuse it anywhere you need.
+    - Free app for simple, fast document signing.
+- Descriptions:
+    - Sign PDFs and images quickly with a free, secure signature app.
+    - Create your signature and finish forms on your phone.
+    - Make, save, and use your e-signature anytime.
+    - No printing, no scanning—just sign and share.
+    - Perfect for contracts, school forms, and receipts.
+
+### Campaign 2 (Premium: US, UK, AU, CA, DE, FR, NL, ES, IT, UAE, SA)
+
+**Angle:** secure, professional, business docs, contracts, compliance.
+
+- Short H:
+    - Digital signature for work
+    - Sign contracts securely
+    - Professional e-signature app
+    - Sign docs on the go
+    - Trusted document signer
+- Long H:
+    - Create a digital signature and sign business documents securely.
+    - Add e-signatures to contracts, PDFs, and scanned forms in seconds.
+    - A professional signature app for teams, school, and personal use.
+    - Secure workflow: create, sign, export, and share your files.
+    - Finish approvals faster with a reliable e-signature.
+- Descriptions:
+    - Professional e-signature for contracts and PDFs.
+    - Secure, fast signing for work or personal documents.
+    - Create, sign, and share files with confidence.
+    - Streamline approvals with a trusted signature app.
+    - Keep your documents secure while you sign.
